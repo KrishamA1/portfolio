@@ -25,6 +25,18 @@
     <section>
       <h2>Cybersecurity projects</h2>
       <div class="grid">
+        <article class="card featured">
+          <p class="tag">Detection engineering · Featured</p>
+          <h3><a href="https://github.com/KrishamA1/mini-siem">Mini-SIEM</a></h3>
+          <p>A small SIEM that ingests Linux, Windows, web-server, file-integrity and application logs. It runs 15 Sigma-style YAML detection rules, including multi-step sequences, mapped to MITRE ATT&amp;CK, and has a web dashboard for alert triage. A demo traces one attack through every system, and all 15 rules fire with no false alarms from normal activity.</p>
+          <p class="stack">Python · Flask · SQLite · YAML · MITRE ATT&amp;CK</p>
+        </article>
+        <article class="card featured">
+          <p class="tag">Machine learning · Featured</p>
+          <h3><a href="https://github.com/KrishamA1/phishing-url-classifier">Phishing URL Classifier</a></h3>
+          <p>An explainable model trained on 235,000 URLs. It shows why a 99.7%-accurate model was learning a quirk of the dataset, and builds an honest domain-level model instead (AUC 0.905 on domains never seen in training). The model is shipped as JSON rather than pickle, so loading it can't run code.</p>
+          <p class="stack">Python · scikit-learn · character n-grams · logistic regression</p>
+        </article>
         <article class="card">
           <p class="tag">Threat detection</p>
           <h3><a href="https://github.com/KrishamA1/log-attack-detector">Log Attack Detector</a></h3>
@@ -102,7 +114,7 @@
           <dt>Security</dt><dd>Threat detection and log analysis, phishing triage, MITRE ATT&amp;CK, file integrity monitoring, authentication and MFA, password hashing, security testing, SQL injection and XSS prevention</dd>
           <dt>Languages</dt><dd>Python, C, C++, SQL, HTML, CSS</dd>
           <dt>Web</dt><dd>Flask, SQLite, Selenium, Requests, aiohttp</dd>
-          <dt>ML and data</dt><dd>TensorFlow/Keras, OpenCV, scikit-learn, pandas, NumPy</dd>
+          <dt>ML and data</dt><dd>scikit-learn, TensorFlow/Keras, OpenCV, pandas, NumPy, model evaluation and data-leakage checks</dd>
           <dt>Tools</dt><dd>Git, GitHub Actions, pytest, PowerShell, Jupyter, VS Code</dd>
         </dl>
       </div>
